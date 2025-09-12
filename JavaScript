@@ -1,0 +1,22 @@
+// Simple JavaScript coding example
+
+// 1. Show a message in the console
+console.log("Hello, Ayshu!");
+
+// 2. Create a simple calculation
+let a = 5;
+let b = 10;
+let sum = a + b;
+console.log("Sum of a and b is:", sum);
+
+// 3. Make a simple function
+function greet(name) {
+    console.log("Welcome, " + name + "!");
+}
+
+greet("Ayshu");
+
+// 4. Simple loop
+for (let i = 1; i <= 5; i++) {
+    console.log("Counting number:", i);
+}
